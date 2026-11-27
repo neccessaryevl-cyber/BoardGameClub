@@ -1,0 +1,2 @@
+# BoardGameClub
+игровой клуб
